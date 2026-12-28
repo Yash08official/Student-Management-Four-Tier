@@ -68,6 +68,7 @@ The application uses JWT-based authentication and role-based authorization.
 - .NET 10 SDK
 - SQL Server LocalDB
 - SQL Server Management Studio (SSMS)
+- Entity Framework Core CLI tool (`dotnet-ef`)
 
 ### Setup Instructions
 
@@ -79,11 +80,15 @@ The application uses JWT-based authentication and role-based authorization.
 
 2. Open `StudentManagementFourTier.slnx` in Visual Studio.
 
-3. Configure the SQL Server connection string in `appsettings.json`.
+3. Configure the SQL Server connection string in `StudentManagement.API/appsettings.json` for your local SQL Server LocalDB instance.
 
-4. Configure the JWT signing key securely using .NET User Secrets.
+4. Configure the JWT signing key securely using .NET User Secrets. Do not commit real secrets or passwords to GitHub.
 
-5. Apply Entity Framework Core migrations to create/update the database.
+5. From the repository root folder, apply the Entity Framework Core migrations:
+
+   ```bash
+   dotnet ef database update --project StudentManagement.DAL --startup-project StudentManagement.API
+   ```
 
 6. Build and run the `StudentManagement.API` project.
 
