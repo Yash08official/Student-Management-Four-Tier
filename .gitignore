@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+
+# Logs
+Logs/
+**/Logs/
+
+# Environment and secrets
+.env
+.env.*
+secrets.json
+
+# Database files
+*.mdf
+*.ldf

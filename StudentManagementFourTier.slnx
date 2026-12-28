@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="StudentManagement.API/StudentManagement.API.csproj" />
+  <Project Path="StudentManagement.BLL/StudentManagement.BLL.csproj" />
+  <Project Path="StudentManagement.Common/StudentManagement.Common.csproj" />
+  <Project Path="StudentManagement.DAL/StudentManagement.DAL.csproj" />
+</Solution>
